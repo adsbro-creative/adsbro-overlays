@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T02:52:52Z",
+  "updatedAt": "2026-12-11T02:55:33Z",
   "niches": [
     {
       "key": "funny",
@@ -29,6 +29,26 @@
     {
       "key": "alam-kota",
       "label": "Alam & Kota"
+    },
+    {
+      "key": "masak",
+      "label": "Masak & Kuliner"
+    },
+    {
+      "key": "ekstrem",
+      "label": "Olahraga Ekstrem"
+    },
+    {
+      "key": "otomotif",
+      "label": "Mobil & Motor"
+    },
+    {
+      "key": "sains",
+      "label": "Sains & Antariksa"
+    },
+    {
+      "key": "trik",
+      "label": "Trik & Rekor"
     }
   ],
   "accounts": [
@@ -229,6 +249,102 @@
       "niche": "motivasi",
       "bahasa": "semua",
       "catatan": "latihan fisik ekstrem, sebagian ngomong; kurasi 11 Des"
+    },
+    {
+      "handle": "notorious_foodie",
+      "niche": "masak",
+      "bahasa": "semua",
+      "catatan": "masak close-up, polos; kurasi 11 Des"
+    },
+    {
+      "handle": "albert_cancook",
+      "niche": "masak",
+      "bahasa": "semua",
+      "catatan": "masak + reaksi, polos; kurasi 11 Des"
+    },
+    {
+      "handle": "tasty",
+      "niche": "masak",
+      "bahasa": "semua",
+      "catatan": "resep close-up; kurasi 11 Des"
+    },
+    {
+      "handle": "willgoz",
+      "niche": "masak",
+      "bahasa": "Indonesia",
+      "catatan": "review kuliner Indonesia, subtitle; kurasi 11 Des"
+    },
+    {
+      "handle": "redbull",
+      "niche": "ekstrem",
+      "bahasa": "semua",
+      "catatan": "aksi ekstrem, teks pendek, brand ketat hak cipta; kurasi 11 Des"
+    },
+    {
+      "handle": "redbullbike",
+      "niche": "ekstrem",
+      "bahasa": "semua",
+      "catatan": "trik sepeda, brand ketat hak cipta; kurasi 11 Des"
+    },
+    {
+      "handle": "gopro",
+      "niche": "ekstrem",
+      "bahasa": "semua",
+      "catatan": "POV aksi, polos; kurasi 11 Des"
+    },
+    {
+      "handle": "peopleareawesome",
+      "niche": "ekstrem",
+      "bahasa": "semua",
+      "catatan": "kompilasi skill, polos; kurasi 11 Des"
+    },
+    {
+      "handle": "topgear",
+      "niche": "otomotif",
+      "bahasa": "semua",
+      "catatan": "mobil, brand ketat hak cipta; kurasi 11 Des"
+    },
+    {
+      "handle": "supercarblondie",
+      "niche": "otomotif",
+      "bahasa": "semua",
+      "catatan": "supercar, sebagian ngomong; kurasi 11 Des"
+    },
+    {
+      "handle": "nasa",
+      "niche": "sains",
+      "bahasa": "semua",
+      "catatan": "antariksa, sebagian teks; kurasi 11 Des"
+    },
+    {
+      "handle": "sciencechannel",
+      "niche": "sains",
+      "bahasa": "semua",
+      "catatan": "cara benda dibuat + sains; kurasi 11 Des"
+    },
+    {
+      "handle": "bbcearth",
+      "niche": "sains",
+      "bahasa": "semua",
+      "catatan": "alam laut, brand ketat hak cipta; kurasi 11 Des"
+    },
+    {
+      "handle": "zachking",
+      "niche": "trik",
+      "bahasa": "semua",
+      "catatan": "ilusi video; kurasi 11 Des"
+    },
+    {
+      "handle": "dudeperfect",
+      "niche": "trik",
+      "bahasa": "semua",
+      "catatan": "trick shot; kurasi 11 Des"
+    },
+    {
+      "handle": "guinnessworldrecords",
+      "niche": "trik",
+      "bahasa": "semua",
+      "catatan": "rekor dunia; kurasi 11 Des"
     }
   ]
 }
