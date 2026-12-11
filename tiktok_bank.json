@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-09-26T00:59:18Z",
+  "updatedAt": "2026-12-11T02:52:52Z",
   "niches": [
     {
       "key": "funny",
@@ -199,6 +199,36 @@
       "niche": "hewan",
       "bahasa": "semua",
       "catatan": "kucing asli, sebagian teks, judul Indonesia; kurasi putaran 2 26 Sep, disetujui Aldo"
+    },
+    {
+      "handle": "afvofficial",
+      "niche": "funny",
+      "bahasa": "semua",
+      "catatan": "video rumahan lucu AFV, watermark kecil + teks pendek; kurasi 11 Des"
+    },
+    {
+      "handle": "animalsdoingthings",
+      "niche": "funny",
+      "bahasa": "semua",
+      "catatan": "hewan kocak, sebagian teks; kurasi 11 Des"
+    },
+    {
+      "handle": "contentbible",
+      "niche": "fails",
+      "bahasa": "semua",
+      "catatan": "momen candid apes, watermark kecil; kurasi 11 Des"
+    },
+    {
+      "handle": "ashtonhallofficial",
+      "niche": "motivasi",
+      "bahasa": "semua",
+      "catatan": "rutinitas pagi + latihan, polos; kurasi 11 Des"
+    },
+    {
+      "handle": "rossedgley",
+      "niche": "motivasi",
+      "bahasa": "semua",
+      "catatan": "latihan fisik ekstrem, sebagian ngomong; kurasi 11 Des"
     }
   ]
 }
